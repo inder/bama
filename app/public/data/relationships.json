@@ -1,0 +1,461 @@
+[
+  {
+    "source": "biden",
+    "target": "jill-biden",
+    "type": "spouse",
+    "weight": 10,
+    "description": "Married since 1977.",
+    "startYear": 1977,
+    "citation": { "url": "https://bidenwhitehouse.archives.gov/administration/dr-biden/", "source": "Biden White House Archives" }
+  },
+  {
+    "source": "biden",
+    "target": "donilon",
+    "type": "longtime-aide",
+    "weight": 10,
+    "description": "Donilon began advising Biden in 1981 and has been described as Biden's chief political strategist for over four decades; called Biden's 'alter ego and shared brain' by reporting.",
+    "startYear": 1981,
+    "citation": { "url": "https://en.wikipedia.org/wiki/Mike_Donilon", "source": "Wikipedia" }
+  },
+  {
+    "source": "biden",
+    "target": "klain",
+    "type": "longtime-aide",
+    "weight": 9,
+    "description": "Klain has worked with Biden since the 1988 campaign and on the Senate Judiciary Committee; later VP chief of staff and WH chief of staff.",
+    "startYear": 1988,
+    "citation": { "url": "https://en.wikipedia.org/wiki/Ron_Klain", "source": "Wikipedia" }
+  },
+  {
+    "source": "biden",
+    "target": "ricchetti",
+    "type": "longtime-aide",
+    "weight": 9,
+    "description": "Ricchetti became counselor to VP Biden in 2012 and his VP chief of staff in 2013; chaired the 2020 campaign and served as White House Counselor through Biden's term.",
+    "startYear": 2012,
+    "citation": { "url": "https://en.wikipedia.org/wiki/Steve_Ricchetti", "source": "Wikipedia" }
+  },
+  {
+    "source": "biden",
+    "target": "reed",
+    "type": "longtime-aide",
+    "weight": 8,
+    "description": "VP Chief of Staff to Biden 2011–2013, Deputy WH Chief of Staff under Biden; identified by reporting as part of the 'Politburo' of inner advisors.",
+    "startYear": 2011,
+    "citation": { "url": "https://www.axios.com/2024/07/12/biden-election-inner-circle-withdrawal-criticism", "source": "Axios" }
+  },
+  {
+    "source": "biden",
+    "target": "dunn",
+    "type": "trusted-advisor-implicit",
+    "weight": 8,
+    "description": "Senior advisor across two stints; identified in reporting as a top-tier advisor though distinct from the inner 'Politburo'.",
+    "startYear": 2020,
+    "citation": { "url": "https://www.washingtonpost.com/politics/2022/03/28/anita-dunn-biden-skdk/", "source": "The Washington Post" }
+  },
+  {
+    "source": "biden",
+    "target": "bernal",
+    "type": "longtime-aide",
+    "weight": 9,
+    "description": "Bernal has worked for the Bidens since the VP years; Tapper and Thompson reporting names him as one of the small inner group ('Politburo') making decisions.",
+    "startYear": 2009,
+    "citation": { "url": "https://www.axios.com/2024/07/12/biden-election-inner-circle-withdrawal-criticism", "source": "Axios" }
+  },
+  {
+    "source": "jill-biden",
+    "target": "bernal",
+    "type": "longtime-aide",
+    "weight": 9,
+    "description": "Bernal is Jill Biden's senior advisor and later chief of staff; closest staff confidant.",
+    "startYear": 2009,
+    "citation": { "url": "https://bidenwhitehouse.archives.gov/administration/dr-biden/staff/", "source": "Biden White House Archives" }
+  },
+  {
+    "source": "biden",
+    "target": "blinken",
+    "type": "longtime-aide",
+    "weight": 9,
+    "description": "Blinken was Biden's Senate Foreign Relations Committee staff director, then NSA to VP Biden, then Deputy SecState — a foreign policy partnership spanning more than two decades.",
+    "startYear": 2002,
+    "citation": { "url": "https://2021-2025.state.gov/biographies/antony-j-blinken/", "source": "U.S. Department of State" }
+  },
+  {
+    "source": "biden",
+    "target": "sullivan",
+    "type": "longtime-aide",
+    "weight": 8,
+    "description": "Sullivan served as NSA to Vice President Biden 2013–2014 and travelled extensively with him.",
+    "startYear": 2013,
+    "citation": { "url": "https://en.wikipedia.org/wiki/Jake_Sullivan", "source": "Wikipedia" }
+  },
+  {
+    "source": "biden",
+    "target": "bedingfield",
+    "type": "longtime-aide",
+    "weight": 7,
+    "description": "Communications director to VP Biden 2015–2017; communications director on 2020 campaign and at White House.",
+    "startYear": 2015,
+    "citation": { "url": "https://bidenwhitehouse.archives.gov/people/kate-bedingfield/", "source": "Biden White House Archives" }
+  },
+  {
+    "source": "biden",
+    "target": "bernstein",
+    "type": "longtime-aide",
+    "weight": 7,
+    "description": "Chief economist to VP Biden 2009–2011 and CEA member from Jan 2021.",
+    "startYear": 2009,
+    "citation": { "url": "https://bidenwhitehouse.archives.gov/cea/about/", "source": "Biden White House Archives" }
+  },
+  {
+    "source": "biden",
+    "target": "tomasini",
+    "type": "longtime-aide",
+    "weight": 7,
+    "description": "Press secretary to VP Biden 2011–2014, Director of Oval Office Operations from 2021, then Deputy Chief of Staff in 2024.",
+    "startYear": 2011,
+    "citation": { "url": "https://bidenwhitehouse.archives.gov/people/annie-tomasini/", "source": "Biden White House Archives" }
+  },
+  {
+    "source": "biden",
+    "target": "kaufman",
+    "type": "longtime-aide",
+    "weight": 9,
+    "description": "Kaufman was Biden's Senate chief of staff for 19 years and held Biden's Senate seat 2009–2010; co-chaired the 2020 transition.",
+    "startYear": 1973,
+    "citation": { "url": "https://en.wikipedia.org/wiki/Ted_Kaufman", "source": "Wikipedia" }
+  },
+  {
+    "source": "biden",
+    "target": "omalley-dillon",
+    "type": "campaign-manager",
+    "weight": 8,
+    "description": "Managed Biden's 2020 general election campaign, served as WH Deputy Chief of Staff, and chaired Biden's 2024 reelection campaign.",
+    "startYear": 2020,
+    "citation": { "url": "https://www.cbsnews.com/news/biden-sending-mike-donilon-jennifer-omalley-dillon-to-oversee-2024-reelection-campaign/", "source": "CBS News" }
+  },
+  {
+    "source": "biden",
+    "target": "harris",
+    "type": "political-ally",
+    "weight": 7,
+    "description": "VP–President partnership; Biden endorsed Harris when he withdrew from the 2024 race in July 2024.",
+    "startYear": 2020,
+    "citation": { "url": "https://bidenwhitehouse.archives.gov/administration/vice-president-harris/", "source": "Biden White House Archives" }
+  },
+  {
+    "source": "biden",
+    "target": "harrison",
+    "type": "political-ally",
+    "weight": 7,
+    "description": "Biden picked Harrison to chair the DNC after the 2020 election.",
+    "startYear": 2021,
+    "citation": { "url": "https://democrats.org/who-we-are/our-leaders/", "source": "Democratic National Committee" }
+  },
+  {
+    "source": "biden",
+    "target": "kerry",
+    "type": "former-colleague",
+    "weight": 8,
+    "description": "Senate Foreign Relations Committee colleagues for over two decades; Kerry chaired SFRC after Biden.",
+    "startYear": 1985,
+    "citation": { "url": "https://en.wikipedia.org/wiki/John_Kerry", "source": "Wikipedia" }
+  },
+  {
+    "source": "biden",
+    "target": "zients",
+    "type": "trusted-advisor-implicit",
+    "weight": 7,
+    "description": "Co-chair of Biden transition; COVID Response Coordinator then Chief of Staff replacing Klain.",
+    "startYear": 2020,
+    "citation": { "url": "https://bidenwhitehouse.archives.gov/people/jeff-zients/", "source": "Biden White House Archives" }
+  },
+  {
+    "source": "klain",
+    "target": "ricchetti",
+    "type": "former-colleague",
+    "weight": 8,
+    "description": "Successive chiefs of staff to VP Biden (Klain 2009–2011, Ricchetti 2013–2017); both served Biden in WH roles.",
+    "startYear": 2009,
+    "citation": { "url": "https://en.wikipedia.org/wiki/Steve_Ricchetti", "source": "Wikipedia" }
+  },
+  {
+    "source": "klain",
+    "target": "donilon",
+    "type": "former-colleague",
+    "weight": 7,
+    "description": "Long-running collaborators in Biden's political operation since the 1988 and subsequent campaigns.",
+    "startYear": 1988,
+    "citation": { "url": "https://en.wikipedia.org/wiki/Mike_Donilon", "source": "Wikipedia" }
+  },
+  {
+    "source": "klain",
+    "target": "reed",
+    "type": "former-colleague",
+    "weight": 7,
+    "description": "Both served in Clinton White House (Reed at DPC, Klain at OVP) and overlapped as senior advisors to VP Biden.",
+    "startYear": 1993,
+    "citation": { "url": "https://en.wikipedia.org/wiki/Bruce_Reed", "source": "Wikipedia" }
+  },
+  {
+    "source": "klain",
+    "target": "zients",
+    "type": "former-colleague",
+    "weight": 7,
+    "description": "Co-chairs of the 2020 Biden-Harris transition; succession Klain → Zients in February 2023.",
+    "startYear": 2020,
+    "citation": { "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2023/01/22/statement-from-president-biden-on-jeff-zients/", "source": "Biden White House Archives" }
+  },
+  {
+    "source": "donilon",
+    "target": "ricchetti",
+    "type": "co-architect-policy",
+    "weight": 8,
+    "description": "Identified together in reporting as part of the small inner group ('the poobahs', 'the grey hairs') controlling political and personal decisions.",
+    "startYear": 2013,
+    "citation": { "url": "https://www.axios.com/2024/07/12/biden-election-inner-circle-withdrawal-criticism", "source": "Axios" }
+  },
+  {
+    "source": "donilon",
+    "target": "reed",
+    "type": "co-architect-policy",
+    "weight": 7,
+    "description": "Named together by reporting as members of the inner 'Politburo' of advisors making top-level decisions.",
+    "startYear": 2021,
+    "citation": { "url": "https://www.axios.com/2024/07/12/biden-election-inner-circle-withdrawal-criticism", "source": "Axios" }
+  },
+  {
+    "source": "ricchetti",
+    "target": "reed",
+    "type": "co-architect-policy",
+    "weight": 7,
+    "description": "Both VP-era chiefs of staff to Biden; both senior advisors throughout the term and in the inner 'Politburo'.",
+    "startYear": 2011,
+    "citation": { "url": "https://www.axios.com/2024/07/12/biden-election-inner-circle-withdrawal-criticism", "source": "Axios" }
+  },
+  {
+    "source": "donilon",
+    "target": "omalley-dillon",
+    "type": "co-architect-policy",
+    "weight": 7,
+    "description": "Co-led the 2024 reelection campaign messaging and operations; departed the White House together in early 2024.",
+    "startYear": 2024,
+    "citation": { "url": "https://www.washingtonpost.com/politics/2024/01/23/top-biden-strategists-leave-white-house-biden-campaign/", "source": "The Washington Post" }
+  },
+  {
+    "source": "blinken",
+    "target": "sullivan",
+    "type": "co-architect-policy",
+    "weight": 8,
+    "description": "Closely aligned foreign-policy team; appeared jointly in major bilateral engagements with China and other partners.",
+    "startYear": 2013,
+    "citation": { "url": "https://2021-2025.state.gov/secretary-antony-j-blinken-and-national-security-advisor-jake-sullivan-statements-to-the-press/", "source": "U.S. Department of State" }
+  },
+  {
+    "source": "rice",
+    "target": "sullivan",
+    "type": "former-colleague",
+    "weight": 7,
+    "description": "Both served on the Obama NSC; Rice as NSA, Sullivan as NSA to VP and at State.",
+    "startYear": 2013,
+    "citation": { "url": "https://obamawhitehouse.archives.gov/administration/eop/nsc", "source": "Obama White House Archives" }
+  },
+  {
+    "source": "rice",
+    "target": "blinken",
+    "type": "former-colleague",
+    "weight": 7,
+    "description": "Both Obama-era NSC senior officials; Rice as NSA, Blinken as Deputy NSA then Deputy SecState.",
+    "startYear": 2013,
+    "citation": { "url": "https://obamawhitehouse.archives.gov/administration/eop/nsc", "source": "Obama White House Archives" }
+  },
+  {
+    "source": "haines",
+    "target": "sullivan",
+    "type": "former-colleague",
+    "weight": 7,
+    "description": "Both Obama-era NSC officials; Haines as Legal Adviser/Deputy NSA, Sullivan as NSA to VP and Director of Policy Planning.",
+    "startYear": 2013,
+    "citation": { "url": "https://obamawhitehouse.archives.gov/administration/eop/nsc", "source": "Obama White House Archives" }
+  },
+  {
+    "source": "burns",
+    "target": "blinken",
+    "type": "former-colleague",
+    "weight": 6,
+    "description": "Burns was Deputy SecState 2011–2014; Blinken was Deputy SecState 2015–2017 — successive deputies under Obama.",
+    "startYear": 2011,
+    "citation": { "url": "https://www.cia.gov/about/director-of-cia/", "source": "Central Intelligence Agency" }
+  },
+  {
+    "source": "kerry",
+    "target": "blinken",
+    "type": "former-colleague",
+    "weight": 7,
+    "description": "Kerry was Secretary of State 2013–2017 with Blinken as Deputy SecState 2015–2017.",
+    "startYear": 2015,
+    "citation": { "url": "https://2021-2025.state.gov/biographies/antony-j-blinken/", "source": "U.S. Department of State" }
+  },
+  {
+    "source": "deese",
+    "target": "zients",
+    "type": "former-colleague",
+    "weight": 7,
+    "description": "Obama NEC and OMB colleagues — Zients NEC Director 2014–2017, Deese OMB Deputy 2013–2015 then Senior Advisor.",
+    "startYear": 2013,
+    "citation": { "url": "https://obamawhitehouse.archives.gov/administration/eop/nec", "source": "Obama White House Archives" }
+  },
+  {
+    "source": "brainard",
+    "target": "deese",
+    "type": "former-colleague",
+    "weight": 6,
+    "description": "Both Obama economic-policy officials at Treasury and at White House.",
+    "startYear": 2013,
+    "citation": { "url": "https://en.wikipedia.org/wiki/Lael_Brainard", "source": "Wikipedia" }
+  },
+  {
+    "source": "brainard",
+    "target": "yellen",
+    "type": "former-colleague",
+    "weight": 6,
+    "description": "Federal Reserve colleagues under Obama appointments — Yellen Chair, Brainard Governor.",
+    "startYear": 2014,
+    "citation": { "url": "https://en.wikipedia.org/wiki/Lael_Brainard", "source": "Wikipedia" }
+  },
+  {
+    "source": "brainard",
+    "target": "rouse",
+    "type": "former-colleague",
+    "weight": 5,
+    "description": "Both Clinton-era NEC alumni.",
+    "startYear": 1998,
+    "citation": { "url": "https://bidenwhitehouse.archives.gov/cea/about/", "source": "Biden White House Archives" }
+  },
+  {
+    "source": "tanden",
+    "target": "rice",
+    "type": "former-colleague",
+    "weight": 5,
+    "description": "Both Obama-administration alumni — Tanden at HHS, Rice at NSC and UN.",
+    "startYear": 2009,
+    "citation": { "url": "https://obamawhitehouse.archives.gov/administration", "source": "Obama White House Archives" }
+  },
+  {
+    "source": "tanden",
+    "target": "reed",
+    "type": "former-colleague",
+    "weight": 6,
+    "description": "Clinton-era Domestic Policy Council colleagues.",
+    "startYear": 1997,
+    "citation": { "url": "https://en.wikipedia.org/wiki/Bruce_Reed", "source": "Wikipedia" }
+  },
+  {
+    "source": "mcdonough",
+    "target": "klain",
+    "type": "former-colleague",
+    "weight": 6,
+    "description": "Successive Obama and Biden White House senior officials; McDonough was Obama Chief of Staff 2013–2017.",
+    "startYear": 2013,
+    "citation": { "url": "https://obamawhitehouse.archives.gov/administration", "source": "Obama White House Archives" }
+  },
+  {
+    "source": "mcdonough",
+    "target": "rice",
+    "type": "former-colleague",
+    "weight": 7,
+    "description": "Obama NSC and chief of staff team — McDonough as CoS, Rice as NSA.",
+    "startYear": 2013,
+    "citation": { "url": "https://obamawhitehouse.archives.gov/administration/eop/nsc", "source": "Obama White House Archives" }
+  },
+  {
+    "source": "mayorkas",
+    "target": "rice",
+    "type": "former-colleague",
+    "weight": 5,
+    "description": "Both Obama administration officials (Mayorkas at DHS/USCIS, Rice at NSC).",
+    "startYear": 2013,
+    "citation": { "url": "https://obamawhitehouse.archives.gov/administration", "source": "Obama White House Archives" }
+  },
+  {
+    "source": "psaki",
+    "target": "klain",
+    "type": "former-colleague",
+    "weight": 6,
+    "description": "Obama administration colleagues; close working relationship in Biden White House.",
+    "startYear": 2009,
+    "citation": { "url": "https://bidenwhitehouse.archives.gov/people/jen-psaki/", "source": "Biden White House Archives" }
+  },
+  {
+    "source": "kjp",
+    "target": "psaki",
+    "type": "former-colleague",
+    "weight": 6,
+    "description": "Principal Deputy under Psaki, then succeeded her as Press Secretary in May 2022.",
+    "startYear": 2021,
+    "citation": { "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2022/05/05/president-biden-announces-karine-jean-pierre-as-white-house-press-secretary/", "source": "Biden White House Archives" }
+  },
+  {
+    "source": "harrison",
+    "target": "cornale",
+    "type": "former-colleague",
+    "weight": 7,
+    "description": "DNC Chair and Executive Director; Cornale runs the day-to-day operations under Harrison.",
+    "startYear": 2021,
+    "citation": { "url": "https://democrats.org/news/dnc-chair-jaime-harrison-announces-key-staff-additions/", "source": "Democratic National Committee" }
+  },
+  {
+    "source": "harrison",
+    "target": "cahill",
+    "type": "former-colleague",
+    "weight": 6,
+    "description": "Cahill served as senior advisor / interim CEO of the DNC; senior advisor to Harrison.",
+    "startYear": 2021,
+    "citation": { "url": "https://democrats.org/news/dnc-announces-additional-key-hires/", "source": "Democratic National Committee" }
+  },
+  {
+    "source": "harrison",
+    "target": "harris",
+    "type": "political-ally",
+    "weight": 6,
+    "description": "DNC Chair coordinated with the Vice President's political operation throughout the term and pivoted the party to Harris in July 2024.",
+    "startYear": 2021,
+    "citation": { "url": "https://democrats.org/who-we-are/our-leaders/", "source": "Democratic National Committee" }
+  },
+  {
+    "source": "garland",
+    "target": "reed",
+    "type": "former-colleague",
+    "weight": 5,
+    "description": "Both Clinton White House / DOJ era — Garland at DOJ, Reed at DPC.",
+    "startYear": 1994,
+    "citation": { "url": "https://en.wikipedia.org/wiki/Merrick_Garland", "source": "Wikipedia" }
+  },
+  {
+    "source": "klain",
+    "target": "dunn",
+    "type": "former-colleague",
+    "weight": 7,
+    "description": "Obama-era WH colleagues; both transition advisors and senior advisors in Biden WH.",
+    "startYear": 2009,
+    "citation": { "url": "https://www.washingtonpost.com/politics/2022/03/28/anita-dunn-biden-skdk/", "source": "The Washington Post" }
+  },
+  {
+    "source": "dunn",
+    "target": "donilon",
+    "type": "co-architect-policy",
+    "weight": 6,
+    "description": "Aligned senior advisors handling political messaging; Donilon strategy, Dunn communications.",
+    "startYear": 2021,
+    "citation": { "url": "https://www.cnn.com/2023/06/11/politics/anita-dunn-white-house-2024/index.html", "source": "CNN" }
+  },
+  {
+    "source": "harris",
+    "target": "omalley-dillon",
+    "type": "campaign-manager",
+    "weight": 7,
+    "description": "Took over running Harris's 2024 campaign immediately after Biden's withdrawal.",
+    "startYear": 2024,
+    "citation": { "url": "https://en.wikipedia.org/wiki/Jen_O%27Malley_Dillon", "source": "Wikipedia" }
+  }
+]

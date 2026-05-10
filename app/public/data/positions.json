@@ -1,0 +1,459 @@
+[
+  {
+    "id": "pos-cos",
+    "title": "White House Chief of Staff",
+    "category": "inner",
+    "tenures": [
+      {
+        "personId": "klain",
+        "startDate": "2021-01-20",
+        "endDate": "2023-02-08",
+        "reportsTo": "biden",
+        "citation": { "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2020/11/11/president-elect-biden-announces-ron-klain-as-white-house-chief-of-staff/", "source": "Biden White House Archives" }
+      },
+      {
+        "personId": "zients",
+        "startDate": "2023-02-08",
+        "endDate": "2025-01-20",
+        "reportsTo": "biden",
+        "citation": { "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2023/01/22/statement-from-president-biden-on-jeff-zients/", "source": "Biden White House Archives" }
+      }
+    ]
+  },
+  {
+    "id": "pos-deputy-cos",
+    "title": "Deputy Chief of Staff",
+    "category": "inner",
+    "tenures": [
+      {
+        "personId": "omalley-dillon",
+        "startDate": "2021-01-20",
+        "endDate": "2024-02-21",
+        "reportsTo": "klain",
+        "notes": "Departed to chair Biden 2024 reelection campaign",
+        "citation": { "url": "https://bidenwhitehouse.archives.gov/people/jen-omalley-dillon/", "source": "Biden White House Archives" }
+      },
+      {
+        "personId": "reed",
+        "startDate": "2021-01-20",
+        "endDate": "2025-01-20",
+        "reportsTo": "klain",
+        "notes": "Policy-focused DCoS throughout the term",
+        "citation": { "url": "https://bidenwhitehouse.archives.gov/people/bruce-reed/", "source": "Biden White House Archives" }
+      },
+      {
+        "personId": "tomasini",
+        "startDate": "2024-02-21",
+        "endDate": "2025-01-20",
+        "reportsTo": "zients",
+        "notes": "Promoted from Director of Oval Office Operations",
+        "citation": { "url": "https://bidenwhitehouse.archives.gov/people/annie-tomasini/", "source": "Biden White House Archives" }
+      }
+    ]
+  },
+  {
+    "id": "pos-senior-advisor",
+    "title": "Senior Advisor to the President",
+    "category": "inner",
+    "tenures": [
+      {
+        "personId": "donilon",
+        "startDate": "2021-01-20",
+        "endDate": "2024-04-15",
+        "reportsTo": "biden",
+        "notes": "Departed to lead Biden 2024 campaign messaging",
+        "citation": { "url": "https://bidenwhitehouse.archives.gov/people/mike-donilon/", "source": "Biden White House Archives" }
+      },
+      {
+        "personId": "dunn",
+        "startDate": "2022-05-05",
+        "endDate": "2024-08-12",
+        "reportsTo": "biden",
+        "notes": "Returned to White House in May 2022; departed in August 2024 to advise the Harris-Walz campaign",
+        "citation": { "url": "https://bidenwhitehouse.archives.gov/people/anita-dunn/", "source": "Biden White House Archives" }
+      },
+      {
+        "personId": "ricchetti",
+        "startDate": "2021-01-20",
+        "endDate": "2025-01-20",
+        "reportsTo": "biden",
+        "notes": "Title is Counselor to the President",
+        "citation": { "url": "https://bidenwhitehouse.archives.gov/people/steve-ricchetti/", "source": "Biden White House Archives" }
+      }
+    ]
+  },
+  {
+    "id": "pos-press-sec",
+    "title": "White House Press Secretary",
+    "category": "whstaff",
+    "tenures": [
+      {
+        "personId": "psaki",
+        "startDate": "2021-01-20",
+        "endDate": "2022-05-13",
+        "reportsTo": "bedingfield",
+        "citation": { "url": "https://bidenwhitehouse.archives.gov/people/jen-psaki/", "source": "Biden White House Archives" }
+      },
+      {
+        "personId": "kjp",
+        "startDate": "2022-05-13",
+        "endDate": "2025-01-20",
+        "reportsTo": "labolt",
+        "citation": { "url": "https://bidenwhitehouse.archives.gov/people/karine-jean-pierre/", "source": "Biden White House Archives" }
+      }
+    ]
+  },
+  {
+    "id": "pos-comms-dir",
+    "title": "White House Communications Director",
+    "category": "whstaff",
+    "tenures": [
+      {
+        "personId": "bedingfield",
+        "startDate": "2021-01-20",
+        "endDate": "2022-07-29",
+        "reportsTo": "klain",
+        "citation": { "url": "https://bidenwhitehouse.archives.gov/people/kate-bedingfield/", "source": "Biden White House Archives" }
+      },
+      {
+        "personId": "labolt",
+        "startDate": "2023-01-30",
+        "endDate": "2025-01-20",
+        "reportsTo": "zients",
+        "notes": "Six-month gap filled by acting officials",
+        "citation": { "url": "https://bidenwhitehouse.archives.gov/people/ben-labolt/", "source": "Biden White House Archives" }
+      }
+    ]
+  },
+  {
+    "id": "pos-nec",
+    "title": "Director, National Economic Council",
+    "category": "inner",
+    "tenures": [
+      {
+        "personId": "deese",
+        "startDate": "2021-01-20",
+        "endDate": "2023-02-21",
+        "reportsTo": "biden",
+        "citation": { "url": "https://bidenwhitehouse.archives.gov/nec/", "source": "Biden White House Archives" }
+      },
+      {
+        "personId": "brainard",
+        "startDate": "2023-02-21",
+        "endDate": "2025-01-20",
+        "reportsTo": "biden",
+        "citation": { "url": "https://bidenwhitehouse.archives.gov/nec/people/lael-brainard/", "source": "Biden White House Archives" }
+      }
+    ]
+  },
+  {
+    "id": "pos-dpc",
+    "title": "Director, Domestic Policy Council",
+    "category": "inner",
+    "tenures": [
+      {
+        "personId": "rice",
+        "startDate": "2021-01-20",
+        "endDate": "2023-05-26",
+        "reportsTo": "biden",
+        "citation": { "url": "https://bidenwhitehouse.archives.gov/dpc/", "source": "Biden White House Archives" }
+      },
+      {
+        "personId": "tanden",
+        "startDate": "2023-05-26",
+        "endDate": "2025-01-20",
+        "reportsTo": "biden",
+        "citation": { "url": "https://bidenwhitehouse.archives.gov/dpc/people/neera-tanden/", "source": "Biden White House Archives" }
+      }
+    ]
+  },
+  {
+    "id": "pos-cea",
+    "title": "Chair, Council of Economic Advisers",
+    "category": "whstaff",
+    "tenures": [
+      {
+        "personId": "rouse",
+        "startDate": "2021-03-12",
+        "endDate": "2023-03-31",
+        "reportsTo": "biden",
+        "confirmed": true,
+        "citation": { "url": "https://www.congress.gov/nomination/117th-congress/61", "source": "U.S. Congress" }
+      },
+      {
+        "personId": "bernstein",
+        "startDate": "2023-07-12",
+        "endDate": "2025-01-20",
+        "reportsTo": "biden",
+        "confirmed": true,
+        "citation": { "url": "https://bidenwhitehouse.archives.gov/cea/about/", "source": "Biden White House Archives" }
+      }
+    ]
+  },
+  {
+    "id": "pos-omb",
+    "title": "Director, Office of Management and Budget",
+    "category": "cabinet",
+    "tenures": [
+      {
+        "personId": "young",
+        "startDate": "2021-03-24",
+        "endDate": "2025-01-20",
+        "reportsTo": "biden",
+        "confirmed": true,
+        "notes": "Acting Director from March 2021; confirmed as Director in March 2022",
+        "citation": { "url": "https://bidenwhitehouse.archives.gov/omb/director/", "source": "Biden White House Archives" }
+      }
+    ]
+  },
+  {
+    "id": "pos-nsa",
+    "title": "National Security Advisor",
+    "category": "inner",
+    "tenures": [
+      {
+        "personId": "sullivan",
+        "startDate": "2021-01-20",
+        "endDate": "2025-01-20",
+        "reportsTo": "biden",
+        "citation": { "url": "https://bidenwhitehouse.archives.gov/nsc/people/jake-sullivan/", "source": "Biden White House Archives" }
+      }
+    ]
+  },
+  {
+    "id": "pos-presidential-personnel",
+    "title": "Director, Presidential Personnel",
+    "category": "whstaff",
+    "tenures": [
+      {
+        "personId": "russell",
+        "startDate": "2021-01-20",
+        "endDate": "2022-02-01",
+        "reportsTo": "klain",
+        "citation": { "url": "https://www.unicef.org/executivedirector/biography", "source": "UNICEF" }
+      }
+    ]
+  },
+  {
+    "id": "pos-public-engagement",
+    "title": "Director, Office of Public Engagement",
+    "category": "whstaff",
+    "tenures": [
+      {
+        "personId": "richmond",
+        "startDate": "2021-01-20",
+        "endDate": "2022-05-25",
+        "reportsTo": "klain",
+        "citation": { "url": "https://bidenwhitehouse.archives.gov/ope/", "source": "Biden White House Archives" }
+      }
+    ]
+  },
+  {
+    "id": "pos-vp",
+    "title": "Vice President",
+    "category": "cabinet",
+    "tenures": [
+      {
+        "personId": "harris",
+        "startDate": "2021-01-20",
+        "endDate": "2025-01-20",
+        "reportsTo": "biden",
+        "confirmed": true,
+        "citation": { "url": "https://bidenwhitehouse.archives.gov/administration/vice-president-harris/", "source": "Biden White House Archives" }
+      }
+    ]
+  },
+  {
+    "id": "pos-state",
+    "title": "Secretary of State",
+    "category": "cabinet",
+    "tenures": [
+      { "personId": "blinken", "startDate": "2021-01-26", "endDate": "2025-01-20", "reportsTo": "biden", "confirmed": true, "citation": { "url": "https://2021-2025.state.gov/biographies/antony-j-blinken/", "source": "U.S. Department of State" } }
+    ]
+  },
+  {
+    "id": "pos-treasury",
+    "title": "Secretary of the Treasury",
+    "category": "cabinet",
+    "tenures": [
+      { "personId": "yellen", "startDate": "2021-01-26", "endDate": "2025-01-20", "reportsTo": "biden", "confirmed": true, "citation": { "url": "https://home.treasury.gov/about/general-information/officials/janet-l-yellen", "source": "U.S. Department of the Treasury" } }
+    ]
+  },
+  {
+    "id": "pos-defense",
+    "title": "Secretary of Defense",
+    "category": "cabinet",
+    "tenures": [
+      { "personId": "austin", "startDate": "2021-01-22", "endDate": "2025-01-20", "reportsTo": "biden", "confirmed": true, "citation": { "url": "https://www.defense.gov/About/Biographies/Biography/Article/2522687/lloyd-j-austin-iii/", "source": "U.S. Department of Defense" } }
+    ]
+  },
+  {
+    "id": "pos-ag",
+    "title": "Attorney General",
+    "category": "cabinet",
+    "tenures": [
+      { "personId": "garland", "startDate": "2021-03-11", "endDate": "2025-01-20", "reportsTo": "biden", "confirmed": true, "citation": { "url": "https://www.justice.gov/ag/staff-profile/meet-attorney-general", "source": "U.S. Department of Justice" } }
+    ]
+  },
+  {
+    "id": "pos-interior",
+    "title": "Secretary of the Interior",
+    "category": "cabinet",
+    "tenures": [
+      { "personId": "haaland", "startDate": "2021-03-16", "endDate": "2025-01-20", "reportsTo": "biden", "confirmed": true, "citation": { "url": "https://www.doi.gov/secretary-deb-haaland", "source": "U.S. Department of the Interior" } }
+    ]
+  },
+  {
+    "id": "pos-agriculture",
+    "title": "Secretary of Agriculture",
+    "category": "cabinet",
+    "tenures": [
+      { "personId": "vilsack", "startDate": "2021-02-24", "endDate": "2025-01-20", "reportsTo": "biden", "confirmed": true, "citation": { "url": "https://www.usda.gov/our-agency/about-usda/our-leadership/secretary-tom-vilsack", "source": "U.S. Department of Agriculture" } }
+    ]
+  },
+  {
+    "id": "pos-commerce",
+    "title": "Secretary of Commerce",
+    "category": "cabinet",
+    "tenures": [
+      { "personId": "raimondo", "startDate": "2021-03-03", "endDate": "2025-01-20", "reportsTo": "biden", "confirmed": true, "citation": { "url": "https://www.commerce.gov/about/leadership/gina-m-raimondo", "source": "U.S. Department of Commerce" } }
+    ]
+  },
+  {
+    "id": "pos-labor",
+    "title": "Secretary of Labor",
+    "category": "cabinet",
+    "tenures": [
+      { "personId": "walsh", "startDate": "2021-03-23", "endDate": "2023-03-11", "reportsTo": "biden", "confirmed": true, "citation": { "url": "https://www.dol.gov/newsroom/releases/osec/osec20230314", "source": "U.S. Department of Labor" } },
+      { "personId": "su", "startDate": "2023-03-11", "endDate": "2025-01-20", "reportsTo": "biden", "confirmed": false, "notes": "Acting Secretary; full nomination did not advance", "citation": { "url": "https://www.dol.gov/agencies/oasam/centers-offices/secretarys-office", "source": "U.S. Department of Labor" } }
+    ]
+  },
+  {
+    "id": "pos-hhs",
+    "title": "Secretary of Health and Human Services",
+    "category": "cabinet",
+    "tenures": [
+      { "personId": "becerra", "startDate": "2021-03-19", "endDate": "2025-01-20", "reportsTo": "biden", "confirmed": true, "citation": { "url": "https://www.hhs.gov/about/leadership/xavier-becerra/index.html", "source": "U.S. Department of Health and Human Services" } }
+    ]
+  },
+  {
+    "id": "pos-hud",
+    "title": "Secretary of Housing and Urban Development",
+    "category": "cabinet",
+    "tenures": [
+      { "personId": "fudge", "startDate": "2021-03-10", "endDate": "2024-03-22", "reportsTo": "biden", "confirmed": true, "citation": { "url": "https://www.hud.gov/about/leadership/secretary", "source": "U.S. Department of Housing and Urban Development" } }
+    ]
+  },
+  {
+    "id": "pos-transport",
+    "title": "Secretary of Transportation",
+    "category": "cabinet",
+    "tenures": [
+      { "personId": "buttigieg", "startDate": "2021-02-03", "endDate": "2025-01-20", "reportsTo": "biden", "confirmed": true, "citation": { "url": "https://www.transportation.gov/meet-secretary/secretary-pete-buttigieg", "source": "U.S. Department of Transportation" } }
+    ]
+  },
+  {
+    "id": "pos-energy",
+    "title": "Secretary of Energy",
+    "category": "cabinet",
+    "tenures": [
+      { "personId": "granholm", "startDate": "2021-02-25", "endDate": "2025-01-20", "reportsTo": "biden", "confirmed": true, "citation": { "url": "https://www.energy.gov/contributors/secretary-energy-jennifer-m-granholm", "source": "U.S. Department of Energy" } }
+    ]
+  },
+  {
+    "id": "pos-education",
+    "title": "Secretary of Education",
+    "category": "cabinet",
+    "tenures": [
+      { "personId": "cardona", "startDate": "2021-03-02", "endDate": "2025-01-20", "reportsTo": "biden", "confirmed": true, "citation": { "url": "https://www.ed.gov/about/ed-overview/biography-secretary-education", "source": "U.S. Department of Education" } }
+    ]
+  },
+  {
+    "id": "pos-va",
+    "title": "Secretary of Veterans Affairs",
+    "category": "cabinet",
+    "tenures": [
+      { "personId": "mcdonough", "startDate": "2021-02-09", "endDate": "2025-01-20", "reportsTo": "biden", "confirmed": true, "citation": { "url": "https://news.va.gov/leadership/secretary-of-veterans-affairs/", "source": "U.S. Department of Veterans Affairs" } }
+    ]
+  },
+  {
+    "id": "pos-dhs",
+    "title": "Secretary of Homeland Security",
+    "category": "cabinet",
+    "tenures": [
+      { "personId": "mayorkas", "startDate": "2021-02-02", "endDate": "2025-01-20", "reportsTo": "biden", "confirmed": true, "citation": { "url": "https://www.dhs.gov/person/alejandro-n-mayorkas", "source": "U.S. Department of Homeland Security" } }
+    ]
+  },
+  {
+    "id": "pos-dni",
+    "title": "Director of National Intelligence",
+    "category": "cabinet",
+    "tenures": [
+      { "personId": "haines", "startDate": "2021-01-21", "endDate": "2025-01-20", "reportsTo": "biden", "confirmed": true, "citation": { "url": "https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence", "source": "Office of the Director of National Intelligence" } }
+    ]
+  },
+  {
+    "id": "pos-cia",
+    "title": "Director, Central Intelligence Agency",
+    "category": "cabinet",
+    "tenures": [
+      { "personId": "burns", "startDate": "2021-03-19", "endDate": "2025-01-20", "reportsTo": "biden", "confirmed": true, "citation": { "url": "https://www.cia.gov/about/director-of-cia/", "source": "Central Intelligence Agency" } }
+    ]
+  },
+  {
+    "id": "pos-un",
+    "title": "U.S. Ambassador to the United Nations",
+    "category": "cabinet",
+    "tenures": [
+      { "personId": "thomas-greenfield", "startDate": "2021-02-25", "endDate": "2025-01-20", "reportsTo": "blinken", "confirmed": true, "citation": { "url": "https://2021-2025.state.gov/biographies/linda-thomas-greenfield/", "source": "U.S. Department of State" } }
+    ]
+  },
+  {
+    "id": "pos-ustr",
+    "title": "United States Trade Representative",
+    "category": "cabinet",
+    "tenures": [
+      { "personId": "tai", "startDate": "2021-03-18", "endDate": "2025-01-20", "reportsTo": "biden", "confirmed": true, "citation": { "url": "https://ustr.gov/about-us/biographies-key-officials/ambassador-katherine-tai", "source": "Office of the U.S. Trade Representative" } }
+    ]
+  },
+  {
+    "id": "pos-epa",
+    "title": "Administrator, Environmental Protection Agency",
+    "category": "cabinet",
+    "tenures": [
+      { "personId": "regan", "startDate": "2021-03-11", "endDate": "2025-01-20", "reportsTo": "biden", "confirmed": true, "citation": { "url": "https://www.epa.gov/aboutepa/epa-administrator", "source": "Environmental Protection Agency" } }
+    ]
+  },
+  {
+    "id": "pos-sba",
+    "title": "Administrator, Small Business Administration",
+    "category": "cabinet",
+    "tenures": [
+      { "personId": "guzman", "startDate": "2021-03-17", "endDate": "2025-01-20", "reportsTo": "biden", "confirmed": true, "citation": { "url": "https://www.sba.gov/person/isabella-casillas-guzman", "source": "U.S. Small Business Administration" } }
+    ]
+  },
+  {
+    "id": "pos-climate",
+    "title": "Special Presidential Envoy for Climate",
+    "category": "cabinet",
+    "tenures": [
+      { "personId": "kerry", "startDate": "2021-01-20", "endDate": "2024-03-06", "reportsTo": "biden", "citation": { "url": "https://2021-2025.state.gov/biographies/john-kerry/", "source": "U.S. Department of State" } }
+    ]
+  },
+  {
+    "id": "pos-dnc-chair",
+    "title": "Chair, Democratic National Committee",
+    "category": "dnc",
+    "tenures": [
+      { "personId": "harrison", "startDate": "2021-01-21", "endDate": "2025-02-01", "reportsTo": "biden", "citation": { "url": "https://democrats.org/who-we-are/our-leaders/", "source": "Democratic National Committee" } }
+    ]
+  },
+  {
+    "id": "pos-dnc-exec",
+    "title": "Executive Director, Democratic National Committee",
+    "category": "dnc",
+    "tenures": [
+      { "personId": "cornale", "startDate": "2021-01-21", "endDate": "2025-02-01", "reportsTo": "harrison", "citation": { "url": "https://democrats.org/news/dnc-chair-jaime-harrison-announces-key-staff-additions/", "source": "Democratic National Committee" } }
+    ]
+  }
+]

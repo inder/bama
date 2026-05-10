@@ -1,0 +1,102 @@
+[
+  {
+    "id": "pat-politburo",
+    "title": "The Politburo: a four-person core that never moved",
+    "finding": "Across four years, four advisors — Mike Donilon, Steve Ricchetti, Bruce Reed, and Anthony Bernal — held continuous positions of trust regardless of formal title. Reporting in 2024 explicitly identified them as the small inner group ('Politburo', 'the poobahs', 'the grey hairs') making top-level decisions, especially in the post-debate period.",
+    "evidenceType": "inference",
+    "citations": [
+      { "url": "https://www.axios.com/2024/07/12/biden-election-inner-circle-withdrawal-criticism", "source": "Axios" }
+    ]
+  },
+  {
+    "id": "pat-vp-staff-dominance",
+    "title": "VP-era staff, not Obama transplants, made the inner circle",
+    "finding": "Of the named inner circle (Klain, Donilon, Ricchetti, Reed, Sullivan, Blinken, O'Malley Dillon, Tomasini, Bedingfield, Bernstein, Bernal, Russell), eleven of twelve had a documented role in Biden's Senate or VP office. Pure Obama-WH transplants without a Biden lineage (e.g. Susan Rice) are the exception, not the rule.",
+    "evidenceType": "data-derived",
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "pat-obama-economic-bench",
+    "title": "Economic policy ran on the Obama-Treasury alumni bench",
+    "finding": "Treasury (Yellen), NEC (Deese → Brainard), CEA (Rouse → Bernstein), OMB acting/director (Young), and Federal Reserve coordination all drew on Obama administration economic-policy veterans. Brainard alone served at Clinton NEC, Obama Treasury, Obama Fed, and Biden NEC.",
+    "evidenceType": "data-derived",
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/cea/about/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "pat-state-nsc-tandem",
+    "title": "State and NSC ran as a single Obama-era tandem",
+    "finding": "Blinken at State and Sullivan at NSC — both Obama-era NSC/State officials with Biden VP service — held their posts continuously for the full term, the only senior foreign-policy structure not to undergo succession.",
+    "evidenceType": "data-derived",
+    "citations": [
+      { "url": "https://2021-2025.state.gov/biographies/antony-j-blinken/", "source": "U.S. Department of State" }
+    ]
+  },
+  {
+    "id": "pat-dpc-turnover",
+    "title": "Domestic Policy churned, National Security did not",
+    "finding": "DPC (Rice → Tanden), NEC (Deese → Brainard), CEA (Rouse → Bernstein), and the chief of staff (Klain → Zients) all turned over at the two-year mark. NSA, State, Treasury, Defense, AG, DHS, DOT, Energy, Education, Interior, Agriculture, Commerce, VA, EPA, USTR, OMB, DNI, CIA, UN held continuous tenure.",
+    "evidenceType": "data-derived",
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "pat-tanden-arc",
+    "title": "The Tanden rehabilitation arc",
+    "finding": "Tanden's OMB nomination was withdrawn in March 2021 over old tweets and Senator Manchin opposition. She remained as Senior Advisor and Staff Secretary, then succeeded Susan Rice at the Domestic Policy Council in May 2023 — the most visible failed-nominee comeback of the term.",
+    "evidenceType": "data-derived",
+    "citations": [
+      { "url": "https://en.wikipedia.org/wiki/Neera_Tanden", "source": "Wikipedia" },
+      { "url": "https://bidenwhitehouse.archives.gov/dpc/people/neera-tanden/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "pat-2024-campaign-drain",
+    "title": "Q1 2024 drain to the campaign hollowed the West Wing's political cell",
+    "finding": "In a three-week window, Donilon, O'Malley Dillon, and (later) Dunn migrated from the White House to the reelection campaign, leaving the West Wing's senior political function thinner than at any prior point of the term. After Biden's withdrawal in July 2024, all three immediately reorganized around Harris within a single news cycle.",
+    "evidenceType": "data-derived",
+    "citations": [
+      { "url": "https://www.washingtonpost.com/politics/2024/01/23/top-biden-strategists-leave-white-house-biden-campaign/", "source": "The Washington Post" }
+    ]
+  },
+  {
+    "id": "pat-cos-style-shift",
+    "title": "Klain → Zients was a deliberate stylistic pivot",
+    "finding": "Klain was a political-operator chief of staff; Zients an operations manager. The handoff aligned with the post-midterms shift from legislative push to implementation and managing economic-policy delivery. The succession is among the few inner-circle pivots that was not a downstream of crisis or campaign demand.",
+    "evidenceType": "inference",
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2023/01/22/statement-from-president-biden-on-jeff-zients/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "pat-debate-tightening",
+    "title": "Post-debate, the Politburo replaced the broader senior staff",
+    "finding": "In the four weeks after the June 27, 2024 debate, reporting describes Biden being shielded from advice outside Donilon, Ricchetti, Reed, and Bernal — a sharper concentration of decision-making than at any earlier point of the term, even relative to early-COVID 2021.",
+    "evidenceType": "inference",
+    "citations": [
+      { "url": "https://www.axios.com/2024/07/12/biden-election-inner-circle-withdrawal-criticism", "source": "Axios" }
+    ]
+  },
+  {
+    "id": "pat-dnc-subordinate",
+    "title": "DNC was downstream of the White House, not coordinate with it",
+    "finding": "The DNC under Harrison (chair) and Cornale (executive director) consistently took strategic direction from White House political staff (Donilon, Dunn, Richmond after his WH departure, then O'Malley Dillon at the 2024 campaign). No major DNC strategic pivot was reported as originating outside the White House orbit.",
+    "evidenceType": "inference",
+    "citations": [
+      { "url": "https://democrats.org/who-we-are/our-leaders/", "source": "Democratic National Committee" }
+    ]
+  },
+  {
+    "id": "pat-clinton-thread-narrow",
+    "title": "Clinton-era veterans cluster narrowly at law and economic policy",
+    "finding": "Clinton-era alumni in the Biden ecosystem cluster around DOJ (Garland, Mayorkas), DPC/NEC tradition (Reed, Brainard, Tanden, Rouse, Cahill), and Treasury (Yellen at CEA, Brainard at NEC). National-security and political-operations roles draw far more heavily from the Obama-Biden VP era than from the Clinton White House.",
+    "evidenceType": "data-derived",
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/", "source": "Biden White House Archives" }
+    ]
+  }
+]

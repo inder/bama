@@ -1,0 +1,645 @@
+[
+  {
+    "id": "biden",
+    "name": "Joseph R. Biden Jr.",
+    "layer": "inner",
+    "bio": "46th President of the United States. Six-term U.S. Senator from Delaware (1973–2009) and Vice President under Barack Obama (2009–2017).",
+    "priorAdmin": [
+      { "admin": "obama-biden-vp", "role": "Vice President", "startYear": 2009, "endYear": 2017, "citation": { "url": "https://obamawhitehouse.archives.gov/administration/vice-president-biden", "source": "Obama White House Archives" } }
+    ],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/administration/president-biden/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "harris",
+    "name": "Kamala D. Harris",
+    "layer": "inner",
+    "bio": "49th Vice President. Former U.S. Senator from California (2017–2021) and Attorney General of California.",
+    "priorAdmin": [],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/administration/vice-president-harris/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "jill-biden",
+    "name": "Jill Biden",
+    "layer": "inner",
+    "bio": "First Lady of the United States; community college educator.",
+    "priorAdmin": [
+      { "admin": "obama-biden-vp", "role": "Second Lady", "startYear": 2009, "endYear": 2017 }
+    ],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/administration/dr-biden/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "klain",
+    "name": "Ron Klain",
+    "layer": "inner",
+    "bio": "White House Chief of Staff (Jan 2021–Feb 2023). Longtime Biden aide; Biden's first VP Chief of Staff (2009–2011).",
+    "priorAdmin": [
+      { "admin": "obama-biden-vp", "role": "Chief of Staff to Vice President Biden", "startYear": 2009, "endYear": 2011 },
+      { "admin": "obama", "role": "White House Ebola Response Coordinator", "startYear": 2014, "endYear": 2015 },
+      { "admin": "clinton", "role": "Chief of Staff to Vice President Gore", "startYear": 1995, "endYear": 1999 },
+      { "admin": "clinton", "role": "Associate Counsel to the President; Chief of Staff to AG", "startYear": 1993, "endYear": 1995 }
+    ],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/people/ronald-klain/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "zients",
+    "name": "Jeff Zients",
+    "layer": "inner",
+    "bio": "White House Chief of Staff (Feb 2023–Jan 2025). White House COVID-19 Response Coordinator (Jan 2021–Apr 2022). Co-chaired Biden transition.",
+    "priorAdmin": [
+      { "admin": "obama", "role": "Director of the National Economic Council", "startYear": 2014, "endYear": 2017 },
+      { "admin": "obama", "role": "Acting Director, OMB", "startYear": 2012, "endYear": 2013 },
+      { "admin": "obama", "role": "Chief Performance Officer & Deputy Director for Management, OMB", "startYear": 2009, "endYear": 2012 }
+    ],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/people/jeff-zients/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "dunn",
+    "name": "Anita Dunn",
+    "layer": "inner",
+    "bio": "Senior Advisor to the President. Returned May 2022 after early-2021 stint; departed August 2024.",
+    "priorAdmin": [
+      { "admin": "obama", "role": "Acting White House Communications Director", "startYear": 2009, "endYear": 2009 }
+    ],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/people/anita-dunn/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "donilon",
+    "name": "Mike Donilon",
+    "layer": "inner",
+    "bio": "Senior Advisor to the President; Biden's chief political strategist since the 1980s. Chief strategist for the 2024 campaign.",
+    "priorAdmin": [
+      { "admin": "obama-biden-vp", "role": "Counselor to the Vice President", "startYear": 2009, "endYear": 2013 }
+    ],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/people/mike-donilon/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "ricchetti",
+    "name": "Steve Ricchetti",
+    "layer": "inner",
+    "bio": "Counselor to the President. Biden's VP Chief of Staff (2013–2017).",
+    "priorAdmin": [
+      { "admin": "obama-biden-vp", "role": "Chief of Staff to Vice President Biden", "startYear": 2013, "endYear": 2017 },
+      { "admin": "clinton", "role": "Deputy Chief of Staff to the President", "startYear": 1998, "endYear": 2001 }
+    ],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/people/steve-ricchetti/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "reed",
+    "name": "Bruce Reed",
+    "layer": "inner",
+    "bio": "Deputy Chief of Staff (policy). Longtime Democratic policy operator.",
+    "priorAdmin": [
+      { "admin": "obama-biden-vp", "role": "Chief of Staff to Vice President Biden", "startYear": 2011, "endYear": 2013 },
+      { "admin": "clinton", "role": "Director, Domestic Policy Council", "startYear": 1996, "endYear": 2001 },
+      { "admin": "clinton", "role": "Deputy Assistant to the President for Domestic Policy", "startYear": 1993, "endYear": 1996 }
+    ],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/people/bruce-reed/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "omalley-dillon",
+    "name": "Jen O'Malley Dillon",
+    "layer": "inner",
+    "bio": "Deputy White House Chief of Staff (Jan 2021–Feb 2023, then again Feb 2023–Feb 2024). Chair of Biden's 2020 campaign and 2024 reelection campaign.",
+    "priorAdmin": [
+      { "admin": "obama", "role": "Deputy Campaign Manager, Obama 2012", "startYear": 2011, "endYear": 2012 }
+    ],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/people/jen-omalley-dillon/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "tomasini",
+    "name": "Annie Tomasini",
+    "layer": "inner",
+    "bio": "Director of Oval Office Operations (2021–Feb 2024); Assistant to the President and Deputy Chief of Staff (Feb 2024–Jan 2025).",
+    "priorAdmin": [
+      { "admin": "obama-biden-vp", "role": "Press Secretary to Vice President Biden", "startYear": 2011, "endYear": 2014 }
+    ],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/people/annie-tomasini/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "russell",
+    "name": "Catherine Russell",
+    "layer": "inner",
+    "bio": "Director, Presidential Personnel (Jan 2021–Feb 2022). Departed to lead UNICEF.",
+    "priorAdmin": [
+      { "admin": "obama", "role": "Ambassador-at-Large for Global Women's Issues", "startYear": 2013, "endYear": 2017 },
+      { "admin": "obama-biden-vp", "role": "Chief of Staff to Second Lady Jill Biden", "startYear": 2011, "endYear": 2013 },
+      { "admin": "clinton", "role": "Senior Advisor, State Department", "startYear": 1997, "endYear": 2001 }
+    ],
+    "citations": [
+      { "url": "https://www.unicef.org/executivedirector/biography", "source": "UNICEF" }
+    ]
+  },
+  {
+    "id": "bernal",
+    "name": "Anthony Bernal",
+    "layer": "inner",
+    "bio": "Senior Advisor to First Lady Jill Biden; chief of staff to the First Lady (2024–2025). Reported to be one of a handful of advisors with closest daily access to the Bidens.",
+    "priorAdmin": [
+      { "admin": "obama-biden-vp", "role": "Deputy Director of Scheduling, Office of Vice President", "startYear": 2009, "endYear": 2017 }
+    ],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/administration/dr-biden/staff/", "source": "Biden White House Archives" },
+      { "url": "https://www.axios.com/2024/07/12/biden-election-inner-circle-withdrawal-criticism", "source": "Axios" }
+    ]
+  },
+  {
+    "id": "kaufman",
+    "name": "Ted Kaufman",
+    "layer": "inner",
+    "bio": "Co-chair, Biden-Harris Transition. Biden's Senate Chief of Staff for nineteen years; appointed to Biden's Senate seat (2009–2010).",
+    "priorAdmin": [],
+    "citations": [
+      { "url": "https://buildbackbetter.gov/team/co-chairs/", "source": "Biden Transition (archived)" }
+    ]
+  },
+  {
+    "id": "blinken",
+    "name": "Antony Blinken",
+    "layer": "cabinet",
+    "bio": "Secretary of State. Longtime Biden foreign policy aide; Senate Foreign Relations Committee staff director under Biden.",
+    "priorAdmin": [
+      { "admin": "obama", "role": "Deputy Secretary of State", "startYear": 2015, "endYear": 2017 },
+      { "admin": "obama", "role": "Deputy National Security Advisor", "startYear": 2013, "endYear": 2015 },
+      { "admin": "obama-biden-vp", "role": "National Security Advisor to Vice President Biden", "startYear": 2009, "endYear": 2013 },
+      { "admin": "clinton", "role": "Senior Director for European Affairs, NSC", "startYear": 1999, "endYear": 2001 }
+    ],
+    "citations": [
+      { "url": "https://2021-2025.state.gov/biographies/antony-j-blinken/", "source": "U.S. Department of State" }
+    ]
+  },
+  {
+    "id": "sullivan",
+    "name": "Jake Sullivan",
+    "layer": "inner",
+    "bio": "National Security Advisor. Former chief foreign policy advisor to Hillary Clinton's 2016 campaign.",
+    "priorAdmin": [
+      { "admin": "obama-biden-vp", "role": "National Security Advisor to Vice President Biden", "startYear": 2013, "endYear": 2014 },
+      { "admin": "obama", "role": "Director of Policy Planning, State Department", "startYear": 2011, "endYear": 2013 },
+      { "admin": "obama", "role": "Deputy Chief of Staff to Secretary Clinton", "startYear": 2009, "endYear": 2011 }
+    ],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/nsc/people/jake-sullivan/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "psaki",
+    "name": "Jen Psaki",
+    "layer": "support",
+    "bio": "White House Press Secretary (Jan 2021–May 2022). Departed for MSNBC.",
+    "priorAdmin": [
+      { "admin": "obama", "role": "White House Communications Director", "startYear": 2015, "endYear": 2017 },
+      { "admin": "obama", "role": "State Department Spokesperson", "startYear": 2013, "endYear": 2015 },
+      { "admin": "obama", "role": "Deputy Press Secretary / Deputy Communications Director", "startYear": 2009, "endYear": 2011 }
+    ],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/people/jen-psaki/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "kjp",
+    "name": "Karine Jean-Pierre",
+    "layer": "support",
+    "bio": "White House Press Secretary (May 2022–Jan 2025). Principal Deputy Press Secretary (Jan 2021–May 2022).",
+    "priorAdmin": [
+      { "admin": "obama", "role": "Regional Political Director, White House Office of Political Affairs", "startYear": 2009, "endYear": 2011 }
+    ],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/people/karine-jean-pierre/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "bedingfield",
+    "name": "Kate Bedingfield",
+    "layer": "support",
+    "bio": "White House Communications Director (Jan 2021–Jul 2022).",
+    "priorAdmin": [
+      { "admin": "obama-biden-vp", "role": "Communications Director to Vice President Biden", "startYear": 2015, "endYear": 2017 }
+    ],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/people/kate-bedingfield/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "labolt",
+    "name": "Ben LaBolt",
+    "layer": "support",
+    "bio": "White House Communications Director (Jan 2023–Jan 2025).",
+    "priorAdmin": [
+      { "admin": "obama", "role": "National Press Secretary, Obama 2012; White House Assistant Press Secretary", "startYear": 2009, "endYear": 2012 }
+    ],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/people/ben-labolt/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "rice",
+    "name": "Susan Rice",
+    "layer": "inner",
+    "bio": "Director, Domestic Policy Council (Jan 2021–May 2023).",
+    "priorAdmin": [
+      { "admin": "obama", "role": "National Security Advisor", "startYear": 2013, "endYear": 2017 },
+      { "admin": "obama", "role": "U.S. Ambassador to the United Nations", "startYear": 2009, "endYear": 2013 },
+      { "admin": "clinton", "role": "Assistant Secretary of State for African Affairs", "startYear": 1997, "endYear": 2001 }
+    ],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/dpc/people/susan-rice/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "tanden",
+    "name": "Neera Tanden",
+    "layer": "inner",
+    "bio": "Senior Advisor and Staff Secretary; Director, Domestic Policy Council (May 2023–Jan 2025). Original OMB nominee whose nomination was withdrawn in March 2021.",
+    "priorAdmin": [
+      { "admin": "obama", "role": "Senior Advisor for Health Reform, HHS", "startYear": 2009, "endYear": 2010 },
+      { "admin": "clinton", "role": "Associate Director, Domestic Policy Council", "startYear": 1997, "endYear": 2001 }
+    ],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/dpc/people/neera-tanden/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "deese",
+    "name": "Brian Deese",
+    "layer": "inner",
+    "bio": "Director, National Economic Council (Jan 2021–Feb 2023).",
+    "priorAdmin": [
+      { "admin": "obama", "role": "Senior Advisor to the President for climate and energy", "startYear": 2015, "endYear": 2017 },
+      { "admin": "obama", "role": "Deputy Director, OMB", "startYear": 2013, "endYear": 2015 }
+    ],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/cea/about/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "brainard",
+    "name": "Lael Brainard",
+    "layer": "inner",
+    "bio": "Director, National Economic Council (Feb 2023–Jan 2025).",
+    "priorAdmin": [
+      { "admin": "obama", "role": "Federal Reserve Governor", "startYear": 2014, "endYear": 2017 },
+      { "admin": "obama", "role": "Under Secretary of the Treasury for International Affairs", "startYear": 2010, "endYear": 2013 },
+      { "admin": "clinton", "role": "Deputy National Economic Advisor", "startYear": 1997, "endYear": 2001 }
+    ],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/nec/people/lael-brainard/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "richmond",
+    "name": "Cedric Richmond",
+    "layer": "support",
+    "bio": "Senior Advisor and Director, Office of Public Engagement (Jan 2021–May 2022).",
+    "priorAdmin": [],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/ope/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "young",
+    "name": "Shalanda Young",
+    "layer": "cabinet",
+    "bio": "Director, Office of Management and Budget (Mar 2022–Jan 2025); Acting Director (Mar 2021–Mar 2022).",
+    "priorAdmin": [],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/omb/director/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "yellen",
+    "name": "Janet Yellen",
+    "layer": "cabinet",
+    "bio": "Secretary of the Treasury.",
+    "priorAdmin": [
+      { "admin": "obama", "role": "Chair, Federal Reserve", "startYear": 2014, "endYear": 2018 },
+      { "admin": "obama", "role": "Vice Chair, Federal Reserve", "startYear": 2010, "endYear": 2014 },
+      { "admin": "clinton", "role": "Chair, Council of Economic Advisers", "startYear": 1997, "endYear": 1999 }
+    ],
+    "citations": [
+      { "url": "https://home.treasury.gov/about/general-information/officials/janet-l-yellen", "source": "U.S. Department of the Treasury" }
+    ]
+  },
+  {
+    "id": "austin",
+    "name": "Lloyd J. Austin III",
+    "layer": "cabinet",
+    "bio": "Secretary of Defense. Required congressional waiver due to recent military service.",
+    "priorAdmin": [
+      { "admin": "obama", "role": "Commander, U.S. Central Command", "startYear": 2013, "endYear": 2016 },
+      { "admin": "obama", "role": "Vice Chief of Staff of the Army", "startYear": 2012, "endYear": 2013 }
+    ],
+    "citations": [
+      { "url": "https://www.defense.gov/About/Biographies/Biography/Article/2522687/lloyd-j-austin-iii/", "source": "U.S. Department of Defense" }
+    ]
+  },
+  {
+    "id": "garland",
+    "name": "Merrick Garland",
+    "layer": "cabinet",
+    "bio": "Attorney General.",
+    "priorAdmin": [
+      { "admin": "clinton", "role": "Principal Associate Deputy Attorney General", "startYear": 1994, "endYear": 1997 },
+      { "admin": "clinton", "role": "Judge, U.S. Court of Appeals D.C. Circuit (appointed)", "startYear": 1997, "endYear": 2021 }
+    ],
+    "citations": [
+      { "url": "https://www.justice.gov/ag/staff-profile/meet-attorney-general", "source": "U.S. Department of Justice" }
+    ]
+  },
+  {
+    "id": "haaland",
+    "name": "Deb Haaland",
+    "layer": "cabinet",
+    "bio": "Secretary of the Interior. First Native American Cabinet secretary.",
+    "priorAdmin": [],
+    "citations": [
+      { "url": "https://www.doi.gov/secretary-deb-haaland", "source": "U.S. Department of the Interior" }
+    ]
+  },
+  {
+    "id": "vilsack",
+    "name": "Tom Vilsack",
+    "layer": "cabinet",
+    "bio": "Secretary of Agriculture.",
+    "priorAdmin": [
+      { "admin": "obama", "role": "Secretary of Agriculture", "startYear": 2009, "endYear": 2017 }
+    ],
+    "citations": [
+      { "url": "https://www.usda.gov/our-agency/about-usda/our-leadership/secretary-tom-vilsack", "source": "U.S. Department of Agriculture" }
+    ]
+  },
+  {
+    "id": "raimondo",
+    "name": "Gina Raimondo",
+    "layer": "cabinet",
+    "bio": "Secretary of Commerce. Former Governor of Rhode Island.",
+    "priorAdmin": [],
+    "citations": [
+      { "url": "https://www.commerce.gov/about/leadership/gina-m-raimondo", "source": "U.S. Department of Commerce" }
+    ]
+  },
+  {
+    "id": "walsh",
+    "name": "Marty Walsh",
+    "layer": "cabinet",
+    "bio": "Secretary of Labor (Mar 2021–Mar 2023). Former Mayor of Boston.",
+    "priorAdmin": [],
+    "citations": [
+      { "url": "https://www.dol.gov/newsroom/releases/osec/osec20230314", "source": "U.S. Department of Labor" }
+    ]
+  },
+  {
+    "id": "su",
+    "name": "Julie Su",
+    "layer": "cabinet",
+    "bio": "Acting Secretary of Labor (Mar 2023–Jan 2025); Deputy Secretary (2021–2023). Nomination as full Secretary did not advance in the Senate.",
+    "priorAdmin": [],
+    "citations": [
+      { "url": "https://www.dol.gov/agencies/oasam/centers-offices/secretarys-office", "source": "U.S. Department of Labor" }
+    ]
+  },
+  {
+    "id": "becerra",
+    "name": "Xavier Becerra",
+    "layer": "cabinet",
+    "bio": "Secretary of Health and Human Services. Former Attorney General of California; former House Democratic Caucus Chairman.",
+    "priorAdmin": [],
+    "citations": [
+      { "url": "https://www.hhs.gov/about/leadership/xavier-becerra/index.html", "source": "U.S. Department of Health and Human Services" }
+    ]
+  },
+  {
+    "id": "fudge",
+    "name": "Marcia Fudge",
+    "layer": "cabinet",
+    "bio": "Secretary of Housing and Urban Development (Mar 2021–Mar 2024).",
+    "priorAdmin": [],
+    "citations": [
+      { "url": "https://www.hud.gov/about/leadership/secretary", "source": "U.S. Department of Housing and Urban Development" }
+    ]
+  },
+  {
+    "id": "buttigieg",
+    "name": "Pete Buttigieg",
+    "layer": "cabinet",
+    "bio": "Secretary of Transportation. Former Mayor of South Bend, Indiana; 2020 Democratic primary candidate.",
+    "priorAdmin": [],
+    "citations": [
+      { "url": "https://www.transportation.gov/meet-secretary/secretary-pete-buttigieg", "source": "U.S. Department of Transportation" }
+    ]
+  },
+  {
+    "id": "granholm",
+    "name": "Jennifer Granholm",
+    "layer": "cabinet",
+    "bio": "Secretary of Energy. Former Governor of Michigan.",
+    "priorAdmin": [],
+    "citations": [
+      { "url": "https://www.energy.gov/contributors/secretary-energy-jennifer-m-granholm", "source": "U.S. Department of Energy" }
+    ]
+  },
+  {
+    "id": "cardona",
+    "name": "Miguel Cardona",
+    "layer": "cabinet",
+    "bio": "Secretary of Education. Former Connecticut Commissioner of Education.",
+    "priorAdmin": [],
+    "citations": [
+      { "url": "https://www.ed.gov/about/ed-overview/biography-secretary-education", "source": "U.S. Department of Education" }
+    ]
+  },
+  {
+    "id": "mcdonough",
+    "name": "Denis McDonough",
+    "layer": "cabinet",
+    "bio": "Secretary of Veterans Affairs.",
+    "priorAdmin": [
+      { "admin": "obama", "role": "White House Chief of Staff", "startYear": 2013, "endYear": 2017 },
+      { "admin": "obama", "role": "Deputy National Security Advisor", "startYear": 2010, "endYear": 2013 },
+      { "admin": "obama", "role": "Chief of Staff, NSC", "startYear": 2009, "endYear": 2010 }
+    ],
+    "citations": [
+      { "url": "https://news.va.gov/leadership/secretary-of-veterans-affairs/", "source": "U.S. Department of Veterans Affairs" }
+    ]
+  },
+  {
+    "id": "mayorkas",
+    "name": "Alejandro Mayorkas",
+    "layer": "cabinet",
+    "bio": "Secretary of Homeland Security.",
+    "priorAdmin": [
+      { "admin": "obama", "role": "Deputy Secretary, DHS", "startYear": 2013, "endYear": 2016 },
+      { "admin": "obama", "role": "Director, U.S. Citizenship and Immigration Services", "startYear": 2009, "endYear": 2013 },
+      { "admin": "clinton", "role": "U.S. Attorney, Central District of California", "startYear": 1998, "endYear": 2001 }
+    ],
+    "citations": [
+      { "url": "https://www.dhs.gov/person/alejandro-n-mayorkas", "source": "U.S. Department of Homeland Security" }
+    ]
+  },
+  {
+    "id": "haines",
+    "name": "Avril Haines",
+    "layer": "cabinet",
+    "bio": "Director of National Intelligence. First woman to lead the U.S. intelligence community.",
+    "priorAdmin": [
+      { "admin": "obama", "role": "Deputy National Security Advisor", "startYear": 2015, "endYear": 2017 },
+      { "admin": "obama", "role": "Deputy Director, Central Intelligence Agency", "startYear": 2013, "endYear": 2015 },
+      { "admin": "obama", "role": "Legal Adviser, NSC", "startYear": 2010, "endYear": 2013 }
+    ],
+    "citations": [
+      { "url": "https://www.dni.gov/index.php/who-we-are/leadership/director-of-national-intelligence", "source": "Office of the Director of National Intelligence" }
+    ]
+  },
+  {
+    "id": "burns",
+    "name": "William J. Burns",
+    "layer": "cabinet",
+    "bio": "Director of the Central Intelligence Agency. Career diplomat.",
+    "priorAdmin": [
+      { "admin": "obama", "role": "Deputy Secretary of State", "startYear": 2011, "endYear": 2014 },
+      { "admin": "obama", "role": "Under Secretary of State for Political Affairs", "startYear": 2008, "endYear": 2011 }
+    ],
+    "citations": [
+      { "url": "https://www.cia.gov/about/director-of-cia/", "source": "Central Intelligence Agency" }
+    ]
+  },
+  {
+    "id": "thomas-greenfield",
+    "name": "Linda Thomas-Greenfield",
+    "layer": "cabinet",
+    "bio": "U.S. Ambassador to the United Nations.",
+    "priorAdmin": [
+      { "admin": "obama", "role": "Assistant Secretary of State for African Affairs", "startYear": 2013, "endYear": 2017 },
+      { "admin": "obama", "role": "Director General of the Foreign Service", "startYear": 2012, "endYear": 2013 }
+    ],
+    "citations": [
+      { "url": "https://2021-2025.state.gov/biographies/linda-thomas-greenfield/", "source": "U.S. Department of State" }
+    ]
+  },
+  {
+    "id": "tai",
+    "name": "Katherine Tai",
+    "layer": "cabinet",
+    "bio": "United States Trade Representative.",
+    "priorAdmin": [
+      { "admin": "obama", "role": "Chief Counsel for China Trade Enforcement, USTR", "startYear": 2011, "endYear": 2014 }
+    ],
+    "citations": [
+      { "url": "https://ustr.gov/about-us/biographies-key-officials/ambassador-katherine-tai", "source": "Office of the U.S. Trade Representative" }
+    ]
+  },
+  {
+    "id": "regan",
+    "name": "Michael S. Regan",
+    "layer": "cabinet",
+    "bio": "Administrator, Environmental Protection Agency. First Black man to lead the EPA.",
+    "priorAdmin": [
+      { "admin": "clinton", "role": "EPA, career staff (Office of Air and Radiation)", "startYear": 1998, "endYear": 2008 }
+    ],
+    "citations": [
+      { "url": "https://www.epa.gov/aboutepa/epa-administrator", "source": "Environmental Protection Agency" }
+    ]
+  },
+  {
+    "id": "kerry",
+    "name": "John Kerry",
+    "layer": "cabinet",
+    "bio": "Special Presidential Envoy for Climate (Jan 2021–Mar 2024).",
+    "priorAdmin": [
+      { "admin": "obama", "role": "Secretary of State", "startYear": 2013, "endYear": 2017 }
+    ],
+    "citations": [
+      { "url": "https://2021-2025.state.gov/biographies/john-kerry/", "source": "U.S. Department of State" }
+    ]
+  },
+  {
+    "id": "rouse",
+    "name": "Cecilia Rouse",
+    "layer": "cabinet",
+    "bio": "Chair, Council of Economic Advisers (Mar 2021–Mar 2023).",
+    "priorAdmin": [
+      { "admin": "obama", "role": "Member, Council of Economic Advisers", "startYear": 2009, "endYear": 2011 },
+      { "admin": "clinton", "role": "Special Assistant to the President, NEC", "startYear": 1998, "endYear": 1999 }
+    ],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/cea/about/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "bernstein",
+    "name": "Jared Bernstein",
+    "layer": "cabinet",
+    "bio": "Chair, Council of Economic Advisers (Jul 2023–Jan 2025); CEA Member from Jan 2021.",
+    "priorAdmin": [
+      { "admin": "obama-biden-vp", "role": "Chief Economist and Economic Adviser to Vice President Biden", "startYear": 2009, "endYear": 2011 }
+    ],
+    "citations": [
+      { "url": "https://bidenwhitehouse.archives.gov/cea/about/", "source": "Biden White House Archives" }
+    ]
+  },
+  {
+    "id": "guzman",
+    "name": "Isabel Guzman",
+    "layer": "cabinet",
+    "bio": "Administrator, Small Business Administration.",
+    "priorAdmin": [
+      { "admin": "obama", "role": "Deputy Chief of Staff and Senior Advisor, SBA", "startYear": 2014, "endYear": 2017 }
+    ],
+    "citations": [
+      { "url": "https://www.sba.gov/person/isabella-casillas-guzman", "source": "U.S. Small Business Administration" }
+    ]
+  },
+  {
+    "id": "harrison",
+    "name": "Jaime Harrison",
+    "layer": "dnc",
+    "bio": "Chair, Democratic National Committee (Jan 2021–Feb 2025). Former chair of South Carolina Democratic Party.",
+    "priorAdmin": [],
+    "citations": [
+      { "url": "https://democrats.org/who-we-are/our-leaders/", "source": "Democratic National Committee" }
+    ]
+  },
+  {
+    "id": "cornale",
+    "name": "Sam Cornale",
+    "layer": "dnc",
+    "bio": "Executive Director, Democratic National Committee (2021–2025).",
+    "priorAdmin": [],
+    "citations": [
+      { "url": "https://democrats.org/news/dnc-chair-jaime-harrison-announces-key-staff-additions/", "source": "Democratic National Committee" }
+    ]
+  },
+  {
+    "id": "cahill",
+    "name": "Mary Beth Cahill",
+    "layer": "dnc",
+    "bio": "Senior Advisor to the DNC Chair; former interim CEO of the DNC.",
+    "priorAdmin": [
+      { "admin": "clinton", "role": "Director, White House Office of Public Liaison", "startYear": 1999, "endYear": 2001 }
+    ],
+    "citations": [
+      { "url": "https://democrats.org/news/dnc-announces-additional-key-hires/", "source": "Democratic National Committee" }
+    ]
+  }
+]
