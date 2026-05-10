@@ -1,0 +1,177 @@
+[
+  {
+    "date": "2021-01-20",
+    "personIds": ["biden", "harris", "klain", "donilon", "ricchetti", "reed", "omalley-dillon", "blinken", "sullivan", "psaki", "bedingfield", "rice", "deese", "tomasini", "russell", "richmond"],
+    "direction": "arrival",
+    "summary": "Inauguration. Inner circle takes office; Klain installed as Chief of Staff with O'Malley Dillon and Reed as deputies.",
+    "citation": { "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2020/11/11/president-elect-biden-announces-ron-klain-as-white-house-chief-of-staff/", "source": "Biden White House Archives" }
+  },
+  {
+    "date": "2021-03-02",
+    "personIds": ["tanden"],
+    "direction": "falling",
+    "summary": "Tanden's OMB nomination withdrawn after Sen. Manchin announces opposition; she remains in advisory roles and later takes over DPC.",
+    "citation": { "url": "https://en.wikipedia.org/wiki/Neera_Tanden", "source": "Wikipedia" }
+  },
+  {
+    "date": "2021-08-12",
+    "personIds": ["dunn"],
+    "direction": "departure",
+    "summary": "Dunn departs first stint as senior advisor and returns to SKDK; she continues to advise Biden informally.",
+    "citation": { "url": "https://en.wikipedia.org/wiki/Anita_Dunn", "source": "Wikipedia" }
+  },
+  {
+    "date": "2022-02-01",
+    "personIds": ["russell"],
+    "direction": "departure",
+    "summary": "Cathy Russell departs Presidential Personnel to lead UNICEF.",
+    "citation": { "url": "https://www.unicef.org/executivedirector/biography", "source": "UNICEF" }
+  },
+  {
+    "date": "2022-05-05",
+    "personIds": ["dunn"],
+    "direction": "rising",
+    "summary": "Dunn returns to White House full-time as senior advisor — a 'permanent' second stint requiring multimillion-dollar financial disclosures.",
+    "citation": { "url": "https://www.washingtonpost.com/politics/2022/03/28/anita-dunn-biden-skdk/", "source": "The Washington Post" }
+  },
+  {
+    "date": "2022-05-13",
+    "personIds": ["psaki", "kjp"],
+    "direction": "pivot",
+    "summary": "Psaki departs for MSNBC; Karine Jean-Pierre becomes Press Secretary, the first Black and openly LGBTQ holder of the role.",
+    "citation": { "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2022/05/05/president-biden-announces-karine-jean-pierre-as-white-house-press-secretary/", "source": "Biden White House Archives" }
+  },
+  {
+    "date": "2022-05-25",
+    "personIds": ["richmond"],
+    "direction": "departure",
+    "summary": "Cedric Richmond leaves the White House to advise the DNC.",
+    "citation": { "url": "https://en.wikipedia.org/wiki/Cedric_Richmond", "source": "Wikipedia" }
+  },
+  {
+    "date": "2022-07-29",
+    "personIds": ["bedingfield"],
+    "direction": "departure",
+    "summary": "Communications Director Kate Bedingfield departs the White House.",
+    "citation": { "url": "https://bidenwhitehouse.archives.gov/people/kate-bedingfield/", "source": "Biden White House Archives" }
+  },
+  {
+    "date": "2022-11-08",
+    "personIds": ["biden", "klain", "donilon", "harrison"],
+    "direction": "rising",
+    "summary": "Midterms exceed expectations; Democrats hold the Senate and limit House losses, strengthening Biden's political team and Klain's standing internally.",
+    "citation": { "url": "https://www.npr.org/2022/11/08/1133762825/2022-midterm-elections-results", "source": "NPR" }
+  },
+  {
+    "date": "2023-01-30",
+    "personIds": ["labolt"],
+    "direction": "arrival",
+    "summary": "Ben LaBolt named White House Communications Director, filling the vacancy left by Bedingfield.",
+    "citation": { "url": "https://bidenwhitehouse.archives.gov/people/ben-labolt/", "source": "Biden White House Archives" }
+  },
+  {
+    "date": "2023-02-08",
+    "personIds": ["klain", "zients"],
+    "direction": "pivot",
+    "summary": "Klain departs as Chief of Staff after two years; Jeff Zients succeeds him. Reporting frames Zients as a manager-CoS contrasted with Klain's political-operator profile.",
+    "citation": { "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2023/01/22/statement-from-president-biden-on-jeff-zients/", "source": "Biden White House Archives" }
+  },
+  {
+    "date": "2023-02-21",
+    "personIds": ["deese", "brainard"],
+    "direction": "pivot",
+    "summary": "Brian Deese departs NEC; Lael Brainard moves from Federal Reserve Vice Chair to NEC Director.",
+    "citation": { "url": "https://bidenwhitehouse.archives.gov/nec/people/lael-brainard/", "source": "Biden White House Archives" }
+  },
+  {
+    "date": "2023-03-11",
+    "personIds": ["walsh", "su"],
+    "direction": "pivot",
+    "summary": "Marty Walsh departs Labor for the NHL Players' Association; Julie Su becomes Acting Secretary; her full nomination never advances.",
+    "citation": { "url": "https://www.dol.gov/newsroom/releases/osec/osec20230314", "source": "U.S. Department of Labor" }
+  },
+  {
+    "date": "2023-05-26",
+    "personIds": ["rice", "tanden"],
+    "direction": "pivot",
+    "summary": "Susan Rice departs as Domestic Policy Advisor; Neera Tanden — the original failed OMB nominee — replaces her, completing her rehabilitation arc.",
+    "citation": { "url": "https://bidenwhitehouse.archives.gov/dpc/people/neera-tanden/", "source": "Biden White House Archives" }
+  },
+  {
+    "date": "2023-07-12",
+    "personIds": ["bernstein", "rouse"],
+    "direction": "pivot",
+    "summary": "Cecilia Rouse departs CEA; Jared Bernstein — Biden's chief economist as VP — confirmed as CEA Chair, deepening longtime-aide bench in economic policy.",
+    "citation": { "url": "https://bidenwhitehouse.archives.gov/cea/about/", "source": "Biden White House Archives" }
+  },
+  {
+    "date": "2024-01-23",
+    "personIds": ["omalley-dillon", "donilon"],
+    "direction": "pivot",
+    "summary": "Senior advisor Mike Donilon and Deputy Chief of Staff Jen O'Malley Dillon move from White House to the 2024 reelection campaign in response to deep concerns about its trajectory.",
+    "citation": { "url": "https://www.washingtonpost.com/politics/2024/01/23/top-biden-strategists-leave-white-house-biden-campaign/", "source": "The Washington Post" }
+  },
+  {
+    "date": "2024-02-21",
+    "personIds": ["tomasini"],
+    "direction": "rising",
+    "summary": "Annie Tomasini promoted from Director of Oval Office Operations to Deputy Chief of Staff — reporting frames her elevation as Biden tightening his innermost personal staff.",
+    "citation": { "url": "https://bidenwhitehouse.archives.gov/people/annie-tomasini/", "source": "Biden White House Archives" }
+  },
+  {
+    "date": "2024-03-06",
+    "personIds": ["kerry"],
+    "direction": "departure",
+    "summary": "John Kerry departs as Special Climate Envoy to support the reelection campaign.",
+    "citation": { "url": "https://2021-2025.state.gov/biographies/john-kerry/", "source": "U.S. Department of State" }
+  },
+  {
+    "date": "2024-03-22",
+    "personIds": ["fudge"],
+    "direction": "departure",
+    "summary": "HUD Secretary Marcia Fudge departs the cabinet.",
+    "citation": { "url": "https://www.hud.gov/about/leadership/secretary", "source": "U.S. Department of Housing and Urban Development" }
+  },
+  {
+    "date": "2024-06-27",
+    "personIds": ["biden", "donilon", "ricchetti", "reed", "bernal", "klain", "dunn"],
+    "direction": "falling",
+    "summary": "Biden's debate performance in Atlanta triggers a multi-week crisis. Reporting names a small inner group — Donilon, Ricchetti, Reed, Bernal — increasingly described as the 'Politburo' protecting the President from outside advice.",
+    "citation": { "url": "https://www.axios.com/2024/07/12/biden-election-inner-circle-withdrawal-criticism", "source": "Axios" }
+  },
+  {
+    "date": "2024-07-21",
+    "personIds": ["biden", "harris", "donilon", "omalley-dillon"],
+    "direction": "pivot",
+    "summary": "Biden withdraws from the 2024 race and endorses Vice President Harris. Power within the political operation pivots to Harris's team within 24 hours.",
+    "citation": { "url": "https://en.wikipedia.org/wiki/Withdrawal_of_Joe_Biden_from_the_2024_United_States_presidential_election", "source": "Wikipedia" }
+  },
+  {
+    "date": "2024-07-22",
+    "personIds": ["omalley-dillon", "harris"],
+    "direction": "rising",
+    "summary": "O'Malley Dillon takes over as chair of the Harris-Walz campaign one day after Biden's withdrawal, carrying the Biden 2024 campaign apparatus into the new ticket.",
+    "citation": { "url": "https://en.wikipedia.org/wiki/Jen_O%27Malley_Dillon", "source": "Wikipedia" }
+  },
+  {
+    "date": "2024-08-12",
+    "personIds": ["dunn"],
+    "direction": "departure",
+    "summary": "Dunn leaves the White House to advise the pro-Harris super PAC, completing the migration of senior political talent out of West Wing into the campaign.",
+    "citation": { "url": "https://www.washingtontimes.com/news/2024/jul/30/longtime-joe-biden-aide-anita-dunn-leaving-white-h/", "source": "The Washington Times" }
+  },
+  {
+    "date": "2024-11-05",
+    "personIds": ["harris", "harrison"],
+    "direction": "falling",
+    "summary": "Harris loses the 2024 election. DNC Chair Harrison and party leadership begin transition to a new chair election in early 2025.",
+    "citation": { "url": "https://en.wikipedia.org/wiki/2024_United_States_presidential_election", "source": "Wikipedia" }
+  },
+  {
+    "date": "2025-01-20",
+    "personIds": ["biden"],
+    "direction": "departure",
+    "summary": "End of Biden term. The 'Politburo' (Donilon, Ricchetti, Reed, Bernal) and the broader senior staff exit the White House together.",
+    "citation": { "url": "https://bidenwhitehouse.archives.gov/", "source": "Biden White House Archives" }
+  }
+]
