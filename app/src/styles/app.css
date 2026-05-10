@@ -197,16 +197,17 @@ a:hover { color: var(--highlight); }
 }
 .viz .legend {
   position: absolute;
-  top: 12px;
+  bottom: 12px;
   left: 12px;
   font-family: var(--sans);
-  font-size: 11px;
+  font-size: 10px;
   color: var(--ink-soft);
-  background: rgba(255,255,255,0.92);
-  padding: 8px 10px;
+  background: rgba(255,255,255,0.85);
+  padding: 6px 8px;
   border: 1px solid var(--rule);
   z-index: 2;
-  line-height: 1.4;
+  line-height: 1.35;
+  pointer-events: none;
 }
 .viz .legend .swatch {
   display: inline-block;

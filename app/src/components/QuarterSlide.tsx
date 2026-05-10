@@ -81,7 +81,9 @@ export function QuarterSlide(props: Props) {
             <div><span className="swatch" style={{ background: '#4d6a91' }}></span>Senior staff</div>
             <div><span className="swatch" style={{ background: '#6e7a3a' }}></span>Cabinet</div>
             <div><span className="swatch" style={{ background: '#8a3a3a' }}></span>DNC</div>
-            <div style={{ marginTop: 4, opacity: 0.7 }}>Tap a node to open profile</div>
+            <div style={{ marginTop: 4, opacity: 0.65, fontStyle: 'italic' }}>
+              Showing only figures with cited edges this quarter.
+            </div>
           </div>
           <NetworkGraph
             people={people}

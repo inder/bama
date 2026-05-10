@@ -21,7 +21,7 @@ interface Dataset {
 export default function App() {
   const [data, setData] = useState<Dataset | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
-  const [weightThreshold, setWeightThreshold] = useState(0);
+  const [weightThreshold, setWeightThreshold] = useState(5);
   const [lineageFilter, setLineageFilter] = useState('all');
 
   useEffect(() => {
